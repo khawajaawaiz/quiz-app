@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cute Quiz App</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <div class="quiz-card">
+    <h1>🌸 Guess the Capital</h1>
+    <h2>Capital of <strong><%= country %></strong>?</h2>
+
+    <form action="/answer" method="POST">
+      <input
+        type="text"
+        name="answer"
+        placeholder="Type your answer here 💭"
+        required
+      />
+      <button type="submit">✨ Check Answer</button>
+    </form>
+
+    <div class="score">
+      🌟 Score: <strong><%= score %></strong>
+    </div>
+
+    <div class="footer">
+      Made with 💖 using Node & PostgreSQL
+    </div>
+  </div>
+
+</body>
+</html>

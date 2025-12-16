@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Card */
+.quiz-card {
+  background: #fff;
+  width: 380px;
+  padding: 32px;
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: popIn 0.6s ease;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Title */
+.quiz-card h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ff7a5c;
+  margin-bottom: 8px;
+}
+
+/* Subtitle */
+.quiz-card h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 24px;
+}
+
+/* Input */
+.quiz-card input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 2px solid #ffe0d3;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 18px;
+  transition: 0.3s;
+}
+
+.quiz-card input:focus {
+  border-color: #ff7a5c;
+  background: #fff7f3;
+}
+
+/* Button */
+.quiz-card button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #ff7a5c, #ffb347);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quiz-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(255, 122, 92, 0.4);
+}
+
+/* Score */
+.score {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #555;
+}
+
+/* Footer */
+.footer {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #aaa;
+}
